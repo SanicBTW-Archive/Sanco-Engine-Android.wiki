@@ -6,7 +6,7 @@
 - 2.3 customsongs.txt - Works the same as freeplay song list but it's used for the external music state
 3. hitsounds (folder)
 - 3.1 hitsoundsList.txt - Not created, you have to manually make it and add the hit sound name that you want to add
-- 3.2 <yourhitsound>.ogg - Has to be an .ogg file or else it won't work lol
+- 3.2 < yourhitsound >.ogg - Has to be an .ogg file or else it won't work lol
 4. scripts (folder, doesn't have any support)
 5. songs (has partial support, only used for the external music state, state isn't available in 0.1)
 6. readme.txt - made for info and shit 

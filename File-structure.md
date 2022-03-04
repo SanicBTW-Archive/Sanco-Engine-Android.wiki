@@ -1,4 +1,3 @@
-# File structure
 (internal storage aka /mnt/sdcard/)
 1. sancoengine_files (parent folder)
 2. data (folder)
